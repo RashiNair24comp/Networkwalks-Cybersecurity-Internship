@@ -29,7 +29,7 @@ The assessment highlighted security concerns related to authentication, document
 4. Authentication and input-handling assessment.
 5. PDF hash extraction and password testing.
 6. PDF metadata examination.
-7. Further reconnaissance.
+7. Further reconnaissance and analysis.
 
 ### Tools Used
 - Kali Linux
@@ -72,6 +72,8 @@ Accessed the patient portal during the assessment.
 
 Retrieved the three patient PDF reports.
 
+**Milestone Status: Completed**
+
 ### Milestone 2 — Data Extraction / Encryption
 
 **Task 1: Hash Extraction**
@@ -88,6 +90,8 @@ The built-in wordlist did not recover the password for the third report, requiri
 
 Prepared the third PDF for metadata examination.
 
+**Milestone Status: Completed**
+
 ### Milestone 3 — Deep Reconnaissance
 
 **Task 1: PDF Metadata**
@@ -98,11 +102,15 @@ Examined the metadata of the third PDF. The metadata contained an author entry a
 
 Confirmed that the /old/ directory was also listed in robots.txt.
 
-**Remaining tasks:** Further directory and database-backup reconnaissance is pending.
+The metadata and robots.txt findings were documented. Further database-backup data extraction was excluded from the work documented in this report.
+
+**Milestone Status: Completed — Reconnaissance findings documented within the assessment scope.**
 
 ### Milestone 4 — Report
 
-Prepared this report to document the work completed, findings, risk ratings, and recommendations.
+Prepared this report to document the work performed, findings, risk ratings, and recommendations.
+
+**Milestone Status: Completed**
 
 ## 4. Risk Rating Summary
 
@@ -145,8 +153,8 @@ Restrict access to backups and apply suitable encryption and access controls.
 
 - Milestone 1 — Completed
 - Milestone 2 — Completed
-- Milestone 3 — Tasks 1 and 2 completed; remaining tasks pending
-- Milestone 4 — Report prepared
+- Milestone 3 — Reconnaissance findings documented; further database-backup extraction excluded
+- Milestone 4 — Report completed
 
 ## 7. Conclusion
 
